@@ -5,7 +5,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Learning+Cloud+%26+DevOps;Building+projects+and+learning+by+doing;Python+%7C+Linux+%7C+AWS+%7C+Git" alt="Typing SVG" />
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=8B5CF6" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Ankita_Nimbalkar &style=flat-square&color=8B5CF6" alt="Profile views" />
 
 </div>
 
@@ -41,10 +41,10 @@ Add links to your own repositories as you publish projects.
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ankita_NimbalkarE&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankita_Nimbalkar&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
   <br />
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=Ankita_Nimbalkar&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </div>
 
 ## 🎯 Current Goals
@@ -59,10 +59,10 @@ Add links to your own repositories as you publish projects.
 
 <div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/Ankita_NimbalkarE">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+<a href="https://www.linkedin.com/inAnkita_Nimbalkar/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
