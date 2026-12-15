@@ -1,3 +1,4 @@
+<div align="center">
 Hi, I'm Ankita Nimbalkar 👋
 
 ### Computer Science Engineering Student | Aspiring Cloud & DevOps Engineer ☁️
@@ -41,9 +42,9 @@ Add links to your own repositories as you publish projects.
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ankita_nimbalkar&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankita_nimbalkar&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitanimbalkar&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
   <br />
-  <img src="https://streak-stats.demolab.com?user=ankita_nimbalkar&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=ankitanimbalkar&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </div>
 
 ## 🎯 Current Goals
@@ -61,7 +62,7 @@ Add links to your own repositories as you publish projects.
 <a href="https://github.com/YOUR_GITHUB_USERNAME">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+<a href="https://www.linkedin.com/in/ankitanimbalkar/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
