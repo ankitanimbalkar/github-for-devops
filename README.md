@@ -1,11 +1,22 @@
 <div align="center">
- Hi, I'm Ankita Nimbalkar 👋
 
-### Computer Science Engineering Student | Aspiring Cloud & DevOps Engineer ☁️
+<img src="./assets/github-banner.png" alt="Ankita Nimbalkar developer banner" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Learning+Cloud+%26+DevOps;Building+projects+and+learning+by+doing;Python+%7C+Linux+%7C+AWS+%7C+Git" alt="Typing SVG" />
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=Ankita_Nimbalkar&style=flat-square&color=8B5CF6" alt="Profile views" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ankita+Nimbalkar+%F0%9F%91%8B;Computer+Science+Engineering+Student;Aspiring+Cloud+%26+DevOps+Engineer;Code+%7C+Learn+%7C+Build+%7C+Grow" alt="Animated introduction" />
+
+<p>
+  <img src="https://img.shields.io/badge/Focus-Cloud%20%26%20DevOps-8B5CF6?style=for-the-badge" alt="Cloud and DevOps focus" />
+  <img src="https://img.shields.io/badge/Always-Learning-6D28D9?style=for-the-badge" alt="Always learning" />
+</p>
+
+<a href="https://www.linkedin.com/in/ankita-nimbalkar-91897b364/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+</a>
+<a href="https://github.com/Ankita_Nimbalkar">
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+</a>
 
 </div>
 
@@ -13,62 +24,91 @@
 
 ## 👩‍💻 About Me
 
-I'm a Computer Science Engineering student passionate about technology, cloud computing, automation, and continuous learning.
+I'm **Ankita Nimbalkar**, a Computer Science Engineering student interested in cloud technologies, automation, and practical software development.
 
-- ☁️ Currently learning **AWS, Linux, Python, and DevOps**.
-- 🛠️ Building practical projects to strengthen my technical skills.
-- 🧩 Interested in cloud infrastructure, scripting, and deployment workflows.
-- 🎯 Career goal: **Cloud Engineer / DevOps Engineer**.
+- ☁️ Exploring **Cloud Computing and DevOps**
+- 🐍 Learning and practising **Python**
+- 🐧 Building foundations in **Linux and networking**
+- 🔧 Using **Git and GitHub** to manage and share projects
+- 🌱 Focused on continuous learning and hands-on practice
+- 🎯 Career goal: grow into a **Cloud / DevOps Engineer**
 
-## 🧰 Tech Stack
+---
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,linux,bash,aws,git,github,docker,kubernetes,mysql,vscode&perline=5" alt="Tech stack icons" />
-</div>
+## 🛠️ Technologies & Tools
 
-**Currently strengthening:** Python · Linux · Bash · AWS fundamentals · Git/GitHub · SQL
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,aws,mysql,vscode&perline=8" alt="Python, Linux, Bash, Git, GitHub, AWS, MySQL and VS Code" />
+</p>
 
-## 🚀 Projects
+<p align="center">
+  <em>I'm actively learning and practising these technologies.</em>
+</p>
 
-Add links to your own repositories as you publish projects.
+---
 
-| Project | Description | Technologies |
-|---|---|---|
-| **Project One** | Add a short, accurate description of a completed project. | Python |
-| **Project Two** | Add a cloud, Linux, or automation project here. | AWS · Linux |
-| **Project Three** | Add another project and link its repository. | Add your tools |
+## 🚀 Featured College Project
+
+### 🤖 AI Resume Builder and Personal Assistant
+
+A college project combining an AI-assisted resume-building concept with personal-assistant functionality.
+
+**Project focus**
+- 📄 Support users in creating and improving resumes.
+- 🤝 Bring resume-building and personal-assistant features together.
+- 💡 Explore practical applications of AI in a user-focused tool.
+
+**Project repository:** Add the repository URL here once it is published.
+
+> Add only the technologies and features implemented in your actual project. You can also add screenshots, a demo link, and setup instructions here.
+
+---
+
+## 📚 Currently Learning
+
+- AWS and cloud computing fundamentals
+- Linux commands and system administration
+- Networking fundamentals
+- Python scripting and automation
+- Git, GitHub, and DevOps fundamentals
+
+---
 
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ankita_NimbalkarE&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankita_Nimbalkar&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=Ankita_Nimbalkar&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<a href="https://github.com/YAnkita
+_Nimbalkar">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+</a>
+<a href="https://github.com/Ankita
+_NimbalkarE">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankita
+  
+  _Nimbalkar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</a>
+
+<img src="https://streak-stats.demolab.com?user=Ankita Nimbalkar&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
 </div>
 
-## 🎯 Current Goals
+---
 
-- [ ] Build and document practical AWS projects.
-- [ ] Improve Python and Bash scripting.
-- [ ] Learn Docker and CI/CD fundamentals.
-- [ ] Practice Git and GitHub workflows.
-- [ ] Contribute to open-source projects.
+## 🤝 Let's Connect
 
-## 🤝 Connect With Me
+- **LinkedIn:** [Ankita Nimbalkar](https://www.linkedin.com/in/ankita-nimbalkar-91897b364/)
+- **GitHub:** [Add your GitHub profile](https://github.com/Ankita_Nimbalkar)
+
+---
 
 <div align="center">
 
-<a href="https://github.com/Ankita_NimbalkarE">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/inAnkita_Nimbalkar/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
+### ✨ Code. Learn. Build. Grow.
 
-<br /><br />
+*“Turning curiosity into code, and ideas into reality.”*
 
-**“Code today, create a better tomorrow.”** ✨
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=100&section=footer" alt="Purple animated-style footer" />
 
 </div>
 
