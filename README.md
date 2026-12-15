@@ -1,4 +1,5 @@
-i, I'm Ankita Nimbalkar 👋
+<div align="center">
+# Hi, I'm Ankita Nimbalkar 👋
 
 ### Computer Science Engineering Student | Aspiring Cloud & DevOps Engineer ☁️
 
