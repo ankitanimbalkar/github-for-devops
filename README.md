@@ -5,7 +5,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Learning+Cloud+%26+DevOps;Building+projects+and+learning+by+doing;Python+%7C+Linux+%7C+AWS+%7C+Git" alt="Typing SVG" />
 
-<img src="https://komarev.com/ghpvc/?username=Ankita_Nimbalkar &style=flat-square&color=8B5CF6" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Ankita_Nimbalkar&style=flat-square&color=8B5CF6" alt="Profile views" />
 
 </div>
 
